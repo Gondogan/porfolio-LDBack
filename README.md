@@ -10,8 +10,8 @@
 
   <!-- Badges Corporativos -->
   <p>
-    <img src="https://img.shields.io/badge/Proyecto-2º_DAW-7C3AED?style=for-the-badge" alt="2º DAW" />
-    <img src="https://img.shields.io/badge/Enfoque-Privacidad_&_UI-191C24?style=for-the-badge" alt="Enfoque" />
+    <img src="https://img.shields.io/badge/Proyecto-Porfolio-7C3AED?style=for-the-badge" alt="Proyecto Porfolio" />
+    <img src="https://img.shields.io/badge/Enfoque-Desarrollo_Web-191C24?style=for-the-badge" alt="Enfoque Desarrollo Web" />
     <img src="https://img.shields.io/badge/Arquitectura-Full_Stack_MVC-6D28D9?style=for-the-badge" alt="Arquitectura" />
   </p>
 
@@ -27,7 +27,7 @@
 
 ---
 
-## 📖 Sobre LDBack S.L.
+## Sobre LDBack S.L.
 
 **LDBack S.L.** es el portfolio corporativo de nuestro estudio de desarrollo web nacido en el ciclo formativo de **Desarrollo de Aplicaciones Web (DAW)**. 
 
@@ -62,7 +62,7 @@ El proyecto sigue una separación limpia entre datos, vistas modulares y recurso
 ```text
 ldback-portfoliov2/
 ├── 📁 data/
-│   └── datosEmpresa.js         # Fuente de datos (servicios, equipo, proyectos)
+│   └── datosEmpresa.js         # Fuente única de datos (servicios, equipo, proyectos)
 ├── 📁 public/
 │   ├── 📁 css/                 # Hojas de estilo (Bootstrap + custom.css corporativo)
 │   ├── 📁 img/                 # Logotipos, avatares, fondos e iconos
