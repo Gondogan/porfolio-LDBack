@@ -1,0 +1,114 @@
+<!-- 1. HERO SECTION (Estilo JohnDoe) -->
+<section id="hero" class="ld-hero">
+  <div class="container h-100">
+    <div class="row h-100 align-items-center">
+      <div class="col-lg-7">
+        <h1 class="ld-hero-title">
+          LDB<span class="ld-accent-red">A</span>CK<br>
+          <span class="ld-hero-subline">S.<span class="ld-accent-yellow">L</span>.</span>
+        </h1>
+        <p class="ld-hero-rotator" id="rotator-text">
+          DESARROLLO WEB FULL-STACK
+        </p>
+      </div>
+    </div>
+  </div>
+  <a href="#about" class="ld-scroll-down">
+    <span>VER MÁS</span>
+    <i class="fa fa-angle-down"></i>
+  </a>
+</section>
+
+<!-- 2. ABOUT US (Estructura y animaciones exactas de Haircut) -->
+<div id="about" class="container-xxl py-5">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-6 wow fadeIn" data-wow-delay="0.1s">
+        <div class="d-flex flex-column">
+          <div class="w-50 bg-secondary p-4 p-md-5" style="position: relative; z-index: 1; border-radius: 6px;">
+            <h1 class="text-uppercase text-primary mb-2" style="font-size: clamp(1.8rem, 2.5vw, 2.4rem);">DESARROLLO</h1>
+            <h2 class="text-uppercase mb-0">WEB</h2>
+          </div>
+          <img class="img-fluid w-75 align-self-end shadow-lg" 
+               src="/img/about.jpg" 
+               alt="LDBack S.L." 
+               style="margin-top: -12%; position: relative; z-index: 2; border-radius: 6px; border: 3px solid #191C24;">
+        </div>
+      </div>
+      <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
+        <p class="d-inline-block bg-secondary text-primary py-1 px-4">{{empresa.sobreNosotros.etiqueta}}</p>
+        <h1 class="text-uppercase mb-4">{{empresa.sobreNosotros.titulo}}</h1>
+        <p>{{empresa.sobreNosotros.parrafo1}}</p>
+        <p class="mb-4">{{empresa.sobreNosotros.parrafo2}}</p>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <h3 class="text-uppercase mb-3">{{empresa.sobreNosotros.dato1Titulo}}</h3>
+            <p class="mb-0">{{empresa.sobreNosotros.dato1Desc}}</p>
+          </div>
+          <div class="col-md-6">
+            <h3 class="text-uppercase mb-3">{{empresa.sobreNosotros.dato2Titulo}}</h3>
+            <p class="mb-0">{{empresa.sobreNosotros.dato2Desc}}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- 3. SERVICES (Disposición siguiente al About Us con las tarjetas y hover + de Haircut) -->
+<div id="services" class="container-xxl py-5">
+  <div class="container">
+    <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+      <p class="d-inline-block bg-secondary text-primary py-1 px-4">Servicios</p>
+      <h1 class="text-uppercase">QUé ES LO QUE OFRECEMOS</h1>
+    </div>
+    <div class="row g-4">
+      {{#each empresa.servicios}}
+      <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+        <div class="service-item position-relative overflow-hidden bg-secondary d-flex h-100 p-5 ps-0">
+          <div class="bg-dark d-flex flex-shrink-0 align-items-center justify-content-center" style="width: 60px; height: 60px;">
+            <img class="img-fluid" src="{{this.icono}}" alt="{{this.titulo}}">
+          </div>
+          <div class="ps-4">
+            <h3 class="text-uppercase mb-3">{{this.titulo}}</h3>
+            <p>{{this.descripcion}}</p>
+            <span class="text-uppercase text-primary">{{this.detalle}}</span>
+          </div>
+          <a class="btn btn-square" href="/servicios" title="Ver todos los servicios"><i class="fa fa-plus text-primary"></i></a>
+        </div>
+      </div>
+      {{/each}}
+    </div>
+  </div>
+</div>
+
+<!-- 4. TEAM (Después de servicios, manteniendo el hover original de Haircut y enlace al perfil) -->
+<div id="team" class="container-xxl py-5">
+  <div class="container">
+    <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+      <p class="d-inline-block bg-secondary text-primary py-1 px-4">Nuestro Equipo</p>
+      <h1 class="text-uppercase">Conoce a LDBack S.L.</h1>
+    </div>
+    <div class="row g-4 justify-content-center">
+      {{#each empresa.equipo}}
+      <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+        <div class="team-item">
+          <div class="team-img position-relative overflow-hidden">
+            <img class="img-fluid w-100" src="{{this.foto}}" alt="{{this.nombre}}">
+            <div class="team-social">
+              <a class="btn btn-square" href="/equipo/{{this.slug}}" title="Ver perfil de {{this.nombre}}"><i class="fa fa-user"></i></a>
+              <a class="btn btn-square" href="{{this.github}}" target="_blank" rel="noopener noreferrer" title="GitHub de {{this.nombre}}"><i class="fab fa-github"></i></a>
+              <a class="btn btn-square" href="#footer-contact" title="Contactar"><i class="fa fa-envelope"></i></a>
+            </div>
+          </div>
+          <div class="bg-secondary text-center p-4">
+            <h5 class="text-uppercase">
+              <a href="/equipo/{{this.slug}}" class="text-white text-decoration-none">{{this.nombre}}</a>
+            </h5>
+            <span class="text-primary">{{this.rol}}</span>
+          </div>
+        </div>
+      </div>
+      {{/each}}
+    </div>
+  </div>
+</div>

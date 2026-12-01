@@ -1,0 +1,75 @@
+<!-- Page Header Start -->
+<div class="container-fluid page-header py-5 mb-5 wow fadeIn" data-wow-delay="0.1s" style="background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url('{{miembro.fondo}}'); background-position: center center; background-repeat: no-repeat; background-size: cover;">
+  <div class="container text-center py-5">
+    <h1 class="display-3 text-white text-uppercase mb-3 animated slideInDown">{{miembro.nombre}}</h1>
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb justify-content-center text-uppercase mb-0">
+        <li class="breadcrumb-item"><a class="text-white" href="/">Inicio</a></li>
+        <li class="breadcrumb-item"><a class="text-white" href="/#team">Equipo</a></li>
+        <li class="breadcrumb-item text-primary active" aria-current="page">{{miembro.nombre}}</li>
+      </ol>
+</nav>
+  </div>
+</div>
+<!-- Page Header End -->
+
+<!-- About Start (Interfaz exacta de Haircut adaptada al perfil) -->
+<div class="container-xxl py-5">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-6 wow fadeIn" data-wow-delay="0.1s">
+        <div class="d-flex flex-column">
+          <img class="img-fluid w-75 align-self-end" src="{{miembro.foto}}" alt="{{miembro.nombre}}">
+          <div class="w-50 bg-secondary p-5" style="margin-top: -25%;">
+            <h1 class="text-uppercase text-primary mb-3">{{miembro.badgeNumero}}</h1>
+            <h2 class="text-uppercase mb-0">{{miembro.badgeTexto}}</h2>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
+        <p class="d-inline-block bg-secondary text-primary py-1 px-4">{{miembro.etiquetaPerfil}} · {{miembro.rol}}</p>
+        <h1 class="text-uppercase mb-4">{{miembro.titularPerfil}}</h1>
+        <p>{{miembro.bio1}}</p>
+        <p class="mb-4">{{miembro.bio2}}</p>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <h3 class="text-uppercase mb-3">{{miembro.hito1Titulo}}</h3>
+            <p class="mb-0">{{miembro.hito1Desc}}</p>
+          </div>
+          <div class="col-md-6">
+            <h3 class="text-uppercase mb-3">{{miembro.hito2Titulo}}</h3>
+            <p class="mb-0">{{miembro.hito2Desc}}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- About End -->
+
+<!-- Especialidades del miembro (Tarjetas de Haircut) -->
+<div class="container-xxl py-5">
+  <div class="container">
+    <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+      <p class="d-inline-block bg-secondary text-primary py-1 px-4">Especialidades</p>
+      <h1 class="text-uppercase">Rol en LDBack S.L.</h1>
+    </div>
+    <div class="row g-4">
+      {{#each miembro.especialidades}}
+      <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+        <div class="service-item position-relative overflow-hidden bg-secondary d-flex h-100 p-5 ps-0">
+          <div class="bg-dark d-flex flex-shrink-0 align-items-center justify-content-center" style="width: 60px; height: 60px;">
+            <img class="img-fluid" src="{{this.icono}}" alt="{{this.titulo}}">
+          </div>
+          <div class="ps-4">
+            <h3 class="text-uppercase mb-3">{{this.titulo}}</h3>
+            <p>{{this.desc}}</p>
+            <span class="text-uppercase text-primary">{{this.etiqueta}}</span>
+          </div>
+          <a class="btn btn-square" href="/#team"><i class="fa fa-arrow-left text-primary"></i></a>
+        </div>
+      </div>
+      {{/each}}
+    </div>
+  </div>
+</div>

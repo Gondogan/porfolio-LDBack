@@ -1,0 +1,17 @@
+{
+  "name": "ldback-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio corporativo de LDBack S.L. y NebriTinder con Express-Handlebars",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "author": "LDBack S.L.",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "express-handlebars": "^6.0.6",
+    "nodemon": "^3.1.14"
+  }
+}
