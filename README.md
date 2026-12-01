@@ -1,6 +1,5 @@
 <div align="center">
 
-  <!-- Logo o Banner Corporativo (si tienes el logo en public/img/logo-ldback-dark.png) -->
   <img src="public/img/logo-ldback-dark.png" alt="LDBack S.L. Logo" width="120" />
 
   <h1>LDBack S.L. — Porfolio Corporativo</h1>
@@ -9,11 +8,11 @@
     <strong>Diseño, código y privacidad por diseño en cada proyecto web.</strong>
   </p>
 
-  <!-- Badges de Estado y Licencia -->
+  <!-- Badges Corporativos -->
   <p>
-    <img src="https://img.shields.io/badge/Estado-Completado-7C3AED?style=for-the-badge" alt="Estado" />
-    <img src="https://img.shields.io/badge/Curso-2º_DAW-191C24?style=for-the-badge" alt="2º DAW" />
-    <img src="https://img.shields.io/badge/Enfoque-Privacidad_&_UI-6D28D9?style=for-the-badge" alt="Enfoque" />
+    <img src="https://img.shields.io/badge/Proyecto-2º_DAW-7C3AED?style=for-the-badge" alt="2º DAW" />
+    <img src="https://img.shields.io/badge/Enfoque-Privacidad_&_UI-191C24?style=for-the-badge" alt="Enfoque" />
+    <img src="https://img.shields.io/badge/Arquitectura-Full_Stack_MVC-6D28D9?style=for-the-badge" alt="Arquitectura" />
   </p>
 
   <p>
@@ -21,14 +20,14 @@
     <a href="#-estructura-del-proyecto">Arquitectura</a> •
     <a href="#-proyecto-estrella-nebritinder">NebriTinder</a> •
     <a href="#-equipo-fundador">Equipo</a> •
-    <a href="#-instalación-y-despliegue">Instalación</a>
+    <a href="#-instalación-y-despliegue-local">Instalación</a>
   </p>
 
 </div>
 
 ---
 
-## Sobre LDBack S.L.
+## 📖 Sobre LDBack S.L.
 
 **LDBack S.L.** es el portfolio corporativo de nuestro estudio de desarrollo web nacido en el ciclo formativo de **Desarrollo de Aplicaciones Web (DAW)**. 
 
@@ -54,7 +53,27 @@ Construido sobre una arquitectura **MVC modular** en servidor, el sitio presenta
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Nodemon](https://img.shields.io/badge/Nodemon-76D04B?style=for-the-badge&logo=nodemon&logoColor=white)
 
-1. **Clonar el repositorio:**
-   ```bash
-   git clone [https://github.com/Gondogan/porfolio-LDBack.git](https://github.com/Gondogan/porfolio-LDBack.git)
-   cd ldback-portfoliov2
+---
+
+## Estructura del Proyecto
+
+El proyecto sigue una separación limpia entre datos, vistas modulares y recursos estáticos:
+
+```text
+ldback-portfoliov2/
+├── 📁 data/
+│   └── datosEmpresa.js         # Fuente de datos (servicios, equipo, proyectos)
+├── 📁 public/
+│   ├── 📁 css/                 # Hojas de estilo (Bootstrap + custom.css corporativo)
+│   ├── 📁 img/                 # Logotipos, avatares, fondos e iconos
+│   ├── 📁 js/                  # Scripts de interacción y animaciones en cliente
+│   └── 📁 lib/                 # Librerías externas (WOW.js, OwlCarousel, Animate.css)
+├── 📁 views/
+│   ├── 📁 layouts/             # Plantilla maestra (main.handlebars)
+│   ├── index.handlebars        # Página de inicio (Hero, About, Services, Team)
+│   ├── perfil.handlebars       # Vista dinámica de perfil individual (/equipo/:slug)
+│   ├── servicios.handlebars    # Catálogo detallado de servicios
+│   └── nebritinder.handlebars  # Landing dedicada al proyecto estrella
+├── index.js                    # Punto de entrada y configuración de rutas Express
+├── package.json                # Dependencias y scripts de ejecución
+└── README.md                   # Documentación del proyecto
