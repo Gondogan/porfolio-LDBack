@@ -36,7 +36,7 @@ Construido sobre una arquitectura **MVC modular** en servidor, el sitio presenta
 
 ---
 
-## 🛠️ Stack Tecnológico
+## Stack Tecnológico
 
 ### Backend & Motor de Plantillas
 ![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
