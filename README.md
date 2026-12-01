@@ -28,7 +28,7 @@
 
 ---
 
-## 📖 Sobre LDBack S.L.
+## Sobre LDBack S.L.
 
 **LDBack S.L.** es el portfolio corporativo de nuestro estudio de desarrollo web nacido en el ciclo formativo de **Desarrollo de Aplicaciones Web (DAW)**. 
 
