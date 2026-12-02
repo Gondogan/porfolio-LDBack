@@ -1,42 +1,79 @@
-# 🚀 LDBack S.L. — Porfolio Corporativo & Proyecto Estrella
+<div align="center">
 
-Porfolio web oficial de la agencia ficticia **LDBack S.L.**, desarrollado como proyecto integrador para el ciclo formativo de **Desarrollo de Aplicaciones Web (DAW)**. 
+  <img src="public/img/logo-ldback-dark.png" alt="LDBack S.L. Logo" width="120" />
 
-El sitio combina una arquitectura robusta en servidor con un diseño moderno, animaciones fluidas y un fuerte enfoque en la ciberseguridad y la privacidad por diseño.
+  <h1>LDBack S.L. - Porfolio Corporativo</h1>
 
----
+  <p>
+    <strong>Diseño, código y privacidad por diseño en cada proyecto web.</strong>
+  </p>
 
-## 🛠️ Stack Tecnológico
+  <!-- Badges Corporativos -->
+  <p>
+    <img src="https://img.shields.io/badge/Proyecto-Porfolio-7C3AED?style=for-the-badge" alt="Proyecto Porfolio" />
+    <img src="https://img.shields.io/badge/Enfoque-Desarrollo_Web-191C24?style=for-the-badge" alt="Enfoque Desarrollo Web" />
+    <img src="https://img.shields.io/badge/Arquitectura-Full_Stack_MVC-6D28D9?style=for-the-badge" alt="Arquitectura" />
+  </p>
 
-* **Backend:** Node.js, Express.js
-* **Motor de Plantillas:** Express-Handlebars (Estructura modular con vistas y partials)
-* **Estilos y UI:** Bootstrap, CSS3 personalizado, Animate.css, Font Awesome
-* **Interactividad:** JavaScript ES6+ (Animaciones de texto rotatorias, menús desplegables adaptativos)
+  <p>
+    <a href="#-stack-tecnológico">Stack Tecnológico</a> •
+    <a href="#-estructura-del-proyecto">Arquitectura</a> •
+    <a href="#-proyecto-estrella-nebritinder">NebriTinder</a> •
+    <a href="#-equipo-fundador">Equipo</a> •
+    <a href="#-instalación-y-despliegue-local">Instalación</a>
+  </p>
 
----
-
-## 👥 Equipo Fundador (2º DAW)
-
-* **Gonzalo Moreno** — *Frontend & UI Developer* (Interfaces dinámicas, diseño visual y experiencia de usuario).
-* **Daniel** — *Backend Developer* (Lógica de servidor, rutas y vistas dinámicas).
-* **Pedro** — *Backend & API Developer* (Estructura de endpoints, arquitectura backend y control de versiones).
-
----
-
-## 🌟 Proyecto Estrella: NebriTinder
-Aplicación web full-stack integrada dentro del porfolio diseñada para conectar talento universitario protegiendo la privacidad del usuario mediante:
-* **Conexión a Ciegas:** Interacción basada en intereses y afinidad antes de mostrar datos sensibles.
-* **Minimapa de Proximidad:** Geolocalización controlada sin exposición exacta en tiempo real.
-* **Arquitectura de Sesiones:** Validación robusta inspirada en normativas GRC.
-  * [🔗 Ver Repositorio de NebriTinder](https://github.com/pedrorodmar/nebriTinder)
+</div>
 
 ---
 
-## ⚙️ Puesta en Marcha Local
+## Sobre LDBack S.L.
 
-Sigue estos pasos para clonar y ejecutar el proyecto en tu entorno local:
+**LDBack S.L.** es el portfolio corporativo de nuestro estudio de desarrollo web nacido en el ciclo formativo de **Desarrollo de Aplicaciones Web (DAW)**. 
 
-1. **Clonar el repositorio:**
-   ```bash
-   git clone [https://github.com/Gondogan/porfolio-LDBack.git](https://github.com/Gondogan/porfolio-LDBack.git)
-   cd ldback-portfoliov2
+Construido sobre una arquitectura **MVC modular** en servidor, el sitio presenta nuestros servicios de ingeniería web, los perfiles técnicos del equipo y nuestro producto insignia (**NebriTinder**), combinando una estética oscura con identidad corporativa morada (`#7C3AED`), animaciones fluidas y renderizado dinámico de plantillas.
+
+---
+
+## Stack Tecnológico
+
+### Backend & Motor de Plantillas
+![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Handlebars](https://img.shields.io/badge/Handlebars.js-f0772b?style=for-the-badge&logo=handlebarsdotjs&logoColor=white)
+
+### Frontend & UI/UX
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript_ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap_5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+### Herramientas & Control de Versiones
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Nodemon](https://img.shields.io/badge/Nodemon-76D04B?style=for-the-badge&logo=nodemon&logoColor=white)
+
+---
+
+## Estructura del Proyecto
+
+El proyecto sigue una separación limpia entre datos, vistas modulares y recursos estáticos:
+
+```text
+ldback-portfoliov2/
+├── 📁 data/
+│   └── datosEmpresa.js         # Fuente única de datos (servicios, equipo, proyectos)
+├── 📁 public/
+│   ├── 📁 css/                 # Hojas de estilo (Bootstrap + custom.css corporativo)
+│   ├── 📁 img/                 # Logotipos, avatares, fondos e iconos
+│   ├── 📁 js/                  # Scripts de interacción y animaciones en cliente
+│   └── 📁 lib/                 # Librerías externas (WOW.js, OwlCarousel, Animate.css)
+├── 📁 views/
+│   ├── 📁 layouts/             # Plantilla maestra (main.handlebars)
+│   ├── index.handlebars        # Página de inicio (Hero, About, Services, Team)
+│   ├── perfil.handlebars       # Vista dinámica de perfil individual (/equipo/:slug)
+│   ├── servicios.handlebars    # Catálogo detallado de servicios
+│   └── nebritinder.handlebars  # Landing dedicada al proyecto estrella
+├── index.js                    # Punto de entrada y configuración de rutas Express
+├── package.json                # Dependencias y scripts de ejecución
+└── README.md                   # Documentación del proyecto
