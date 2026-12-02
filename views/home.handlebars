@@ -81,7 +81,7 @@
   </div>
 </div>
 
-<!-- 4. TEAM (Después de servicios, manteniendo el hover original de Haircut y enlace al perfil) -->
+<!-- 4. TEAM (Cajón deslizante morado bajo el bloque de nombre y rol) -->
 <div id="team" class="container-xxl py-5">
   <div class="container">
     <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
@@ -91,21 +91,39 @@
     <div class="row g-4 justify-content-center">
       {{#each empresa.equipo}}
       <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
-        <div class="team-item">
+        <div class="team-item ld-team-card">
+          
+          <!-- Imagen limpia sin cortina encima -->
           <div class="team-img position-relative overflow-hidden">
-            <img class="img-fluid w-100" src="{{this.foto}}" alt="{{this.nombre}}">
-            <div class="team-social">
-              <a class="btn btn-square" href="/equipo/{{this.slug}}" title="Ver perfil de {{this.nombre}}"><i class="fa fa-user"></i></a>
-              <a class="btn btn-square" href="{{this.github}}" target="_blank" rel="noopener noreferrer" title="GitHub de {{this.nombre}}"><i class="fab fa-github"></i></a>
-              <a class="btn btn-square" href="#footer-contact" title="Contactar"><i class="fa fa-envelope"></i></a>
-            </div>
+            <a href="/equipo/{{this.slug}}">
+              <img class="img-fluid w-100" src="{{this.foto}}" alt="{{this.nombre}}">
+            </a>
           </div>
-          <div class="bg-secondary text-center p-4">
-            <h5 class="text-uppercase">
+
+          <!-- Bloque principal de Nombre y Rol (en primer plano z-index: 2) -->
+          <div class="ld-team-info bg-secondary text-center p-4">
+            <h5 class="text-uppercase mb-1">
               <a href="/equipo/{{this.slug}}" class="text-white text-decoration-none">{{this.nombre}}</a>
             </h5>
             <span class="text-primary">{{this.rol}}</span>
           </div>
+
+          <!-- Cajón morado deslizante (sale por detrás z-index: 1) -->
+          <div class="ld-team-drawer">
+            <a class="ld-drawer-btn" href="/equipo/{{this.slug}}" title="Ver perfil de {{this.nombre}}">
+              <i class="fa fa-user"></i>
+              <span>Perfil</span>
+            </a>
+            <a class="ld-drawer-btn" href="{{this.github}}" target="_blank" rel="noopener noreferrer" title="GitHub de {{this.nombre}}">
+              <i class="fab fa-github"></i>
+              <span>GitHub</span>
+            </a>
+            <a class="ld-drawer-btn" href="#footer-contact" title="Contactar con {{this.nombre}}">
+              <i class="fa fa-envelope"></i>
+              <span>Correo</span>
+            </a>
+          </div>
+
         </div>
       </div>
       {{/each}}

@@ -54,7 +54,6 @@
 
 /* Forzar cualquier icono PNG negro o gris a color morado corporativo (#7C3AED) */
 .service-item img {
-
   width: 44px !important;
   height: 44px !important;
   object-fit: contain;
@@ -207,12 +206,6 @@
               url('/img/bg-nebritinder.jpg') center center / cover no-repeat !important;
 }
 
-/* Ajuste altura uniforme en imágenes de equipo */
-.team-item .team-img img {
-  height: 360px;
-  object-fit: cover;
-}
-
 /* Invertir capas: Foto en primer plano, cuadro de 2º DAW detrás */
 .col-lg-6 .d-flex.flex-column img {
   position: relative;
@@ -222,4 +215,123 @@
 .col-lg-6 .d-flex.flex-column .bg-secondary {
   position: relative;
   z-index: 1;
+}
+
+/* =========================================================
+   TARJETAS DE EQUIPO: ENCUADRE UNIFORME + CAJÓN DESLIZANTE
+   ========================================================= */
+
+.ld-team-card {
+  position: relative;
+  border-radius: 6px;
+}
+
+/* 1. Encuadre exacto alejado en reposo y ajustado al borde en hover */
+.ld-team-card .team-img {
+  position: relative;
+  z-index: 2;
+  background-color: #191C24;
+  border-radius: 6px 6px 0 0;
+  overflow: hidden;
+  padding: 14px;
+}
+
+/* Anular definitivamente las cortinas oscuras heredadas de style.css */
+.ld-team-card .team-img::before,
+.ld-team-card .team-img::after {
+  display: none !important;
+  content: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+}
+
+.ld-team-card .team-img img {
+  width: 100%;
+  height: 360px !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+  transform: scale(0.93);
+  transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* Al hacer hover se acerca hasta encajar justo en las líneas sin cortarse */
+.ld-team-card:hover .team-img img {
+  transform: scale(1.12);
+}
+
+/* Ajuste específico SOLO para Daniel (team-2) y Pedro (team-3) */
+.ld-team-card .team-img img[src*="team-2"],
+.ld-team-card .team-img img[src*="team-3"] {
+  border-radius: 50%;
+  transform: scale(0.84);
+}
+
+.ld-team-card:hover .team-img img[src*="team-2"],
+.ld-team-card:hover .team-img img[src*="team-3"] {
+  transform: scale(0.98);
+}
+
+/* 2. Bloque de nombre y rol en primer plano */
+.ld-team-info {
+  position: relative;
+  z-index: 2;
+  border-bottom: 2px solid #7C3AED;
+}
+
+/* 3. Cajón morado oculto detrás del bloque de nombre/rol */
+.ld-team-drawer {
+  position: relative;
+  z-index: 1;
+  background-color: #7C3AED;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 12px 16px;
+  border-radius: 0 0 6px 6px;
+  margin-top: -54px;
+  opacity: 0;
+  transform: translateY(-15px);
+  transition: margin-top 0.35s cubic-bezier(0.25, 0.8, 0.25, 1),
+              transform 0.35s cubic-bezier(0.25, 0.8, 0.25, 1),
+              opacity 0.25s ease;
+}
+
+/* Al pasar el ratón por encima de la tarjeta, baja el cajón */
+.ld-team-card:hover .ld-team-drawer,
+.ld-team-card:focus-within .ld-team-drawer {
+  margin-top: 0;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Estilo de los botones dentro del cajón morado */
+.ld-drawer-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #ffffff;
+  background-color: rgba(9, 9, 20, 0.28);
+  padding: 6px 14px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.ld-drawer-btn:hover {
+  background-color: #090914;
+  color: #c4b5fd;
+  transform: translateY(-2px);
+}
+
+/* En móvil/tablet lo dejamos desplegado automáticamente */
+@media (hover: none) {
+  .ld-team-drawer {
+    margin-top: 0;
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
