@@ -2,7 +2,7 @@
 
   <img src="public/img/logo-ldback-dark.png" alt="LDBack S.L. Logo" width="120" />
 
-  <h1>LDBack S.L. — Porfolio Corporativo</h1>
+  <h1>LDBack S.L. - Porfolio Corporativo</h1>
 
   <p>
     <strong>Diseño, código y privacidad por diseño en cada proyecto web.</strong>
