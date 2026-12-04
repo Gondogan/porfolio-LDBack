@@ -87,6 +87,98 @@ const datosEmpresa = {
       }
     ]
   },
+  otrosProyectos: [
+    {
+      slug: "combate-rpg",
+      icono: "fas fa-dragon",
+      nombre: "Combate RPG",
+      etiqueta: "JAVA · POO",
+      eslogan: "Sistema de combate táctico por turnos inspirado en la fantasía oscura",
+      descripcion: "Videojuego de rol y combate por turnos desarrollado íntegramente en Java bajo principios de Programación Orientada a Objetos. Implementa jerarquías de personajes, gestión de estados alterados, habilidades especiales e inteligencia artificial básica para enemigos.",
+      github: "https://github.com/Gondogan/Berserk_RPG",
+      tecnologias: ["Java", "POO", "Herencia & Polimorfismo", "Colecciones", "Clean Code"],
+      funcionalidades: [
+        {
+          icono: "fas fa-fist-raised",
+          titulo: "Combate por Turnos",
+          descripcion: "Motor de batalla dinámico con cálculo de daño crítico, defensa, gestión de estamina y toma de decisiones tácticas en cada ronda.",
+          etiqueta: "LÓGICA DE JUEGO"
+        },
+        {
+          icono: "fas fa-users-cog",
+          titulo: "Clases y Habilidades",
+          descripcion: "Diseño modular de héroes y enemigos con atributos únicos, equipamiento evolutivo y ataques especiales diferenciados.",
+          etiqueta: "ARQUITECTURA POO"
+        },
+        {
+          icono: "fas fa-shield-alt",
+          titulo: "Control de Flujo Robusto",
+          descripcion: "Validación estricta de entradas por consola y manejo de excepciones para garantizar partidas estables sin bloqueos.",
+          etiqueta: "CÓDIGO DEFENSIVO"
+        }
+      ]
+    },
+    {
+      slug: "solitario",
+      icono: "fas fa-layer-group",
+      nombre: "Solitario",
+      etiqueta: "JAVA · MYSQL",
+      eslogan: "Lógica clásica de cartas con motor de reglas y persistencia relacional",
+      descripcion: "Implementación completa del tradicional juego de cartas Solitario en Java. Combina estructuras de datos dinámicas (pilas y listas enlazadas) para gestionar los mazos con persistencia de partidas y estadísticas de jugadores en MySQL.",
+      github: "https://github.com/Gondogan/Solitario_proyecto",
+      tecnologias: ["Java", "MySQL", "JDBC", "Estructuras de Datos", "SQL"],
+      funcionalidades: [
+        {
+          icono: "fas fa-random",
+          titulo: "Motor de Reglas y Mazos",
+          descripcion: "Barajado aleatorio, validación automática de movimientos legales entre columnas y detección de victoria o bloqueo.",
+          etiqueta: "ALGORITMIA"
+        },
+        {
+          icono: "fas fa-database",
+          titulo: "Persistencia en MySQL",
+          descripcion: "Almacenamiento de puntuaciones, tiempos récord e historial de partidas mediante conexión relacional segura.",
+          etiqueta: "BASE DE DATOS"
+        },
+        {
+          icono: "fas fa-undo-alt",
+          titulo: "Gestión de Estados",
+          descripcion: "Control preciso de pilas de descarte, cartas ocultas y deshacer jugadas manteniendo la integridad de la partida.",
+          etiqueta: "ESTRUCTURAS DE DATOS"
+        }
+      ]
+    },
+    {
+      slug: "trivial-halloween",
+      icono: "fas fa-ghost",
+      nombre: "Trivial Halloween",
+      etiqueta: "WEB INTERACTIVA",
+      eslogan: "Experiencia web interactiva de preguntas, contrarreloj y puntuación",
+      descripcion: "Aplicación web interactiva temática desarrollada con tecnologías front-end nativas. Ofrece partidas dinámicas de preguntas y respuestas con feedback visual inmediato, control de rondas y clasificación final.",
+      github: "https://github.com/Gondogan/Trivial_Halloween",
+      tecnologias: ["JavaScript ES6", "HTML5", "CSS3", "DOM Manipulation", "Responsive UI"],
+      funcionalidades: [
+        {
+          icono: "fas fa-bolt",
+          titulo: "Dinámica en Tiempo Real",
+          descripcion: "Manipulación fluida del DOM para actualizar preguntas, respuestas y marcadores al instante sin recargar la página.",
+          etiqueta: "FRONTEND INTERACTIVO"
+        },
+        {
+          icono: "fas fa-palette",
+          titulo: "Ambientación Temática",
+          descripcion: "Diseño visual inmersivo adaptado a móviles y escritorio con animaciones CSS y retroalimentación visual de aciertos y fallos.",
+          etiqueta: "DISEÑO UI/UX"
+        },
+        {
+          icono: "fas fa-trophy",
+          titulo: "Sistema de Puntuación",
+          descripcion: "Cálculo automático de rachas de aciertos, control de progreso por ronda y pantalla de resultados personalizada.",
+          etiqueta: "LÓGICA EN CLIENTE"
+        }
+      ]
+    }
+  ],
   equipo: [
     {
       slug: "gonzalo",
