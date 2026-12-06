@@ -29,6 +29,22 @@ router.get("/proyectos/nebritinder", (req, res) => {
   });
 });
 
+// 3B. Páginas individuales para Combate RPG, Solitario y Trivial Halloween
+router.get("/proyectos/:slug", (req, res) => {
+  const proyectoEncontrado = datosEmpresa.otrosProyectos.find(p => p.slug === req.params.slug);
+
+  if (!proyectoEncontrado) {
+    return res.redirect("/proyectos/nebritinder");
+  }
+
+  res.render("proyectos-detalle", {
+    tituloPagina: `${proyectoEncontrado.nombre} | Proyectos - LDBack S.L.`,
+    empresa: datosEmpresa,
+    proyecto: proyectoEncontrado,
+    esProyectos: true
+  });
+});
+
 // 4. Perfil individual de cada miembro (Estilo About Us de Haircut)
 router.get("/equipo/:slug", (req, res) => {
   const miembro = datosEmpresa.equipo.find(m => m.slug === req.params.slug);

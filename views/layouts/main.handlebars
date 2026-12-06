@@ -56,6 +56,9 @@
             <a href="#" class="nav-link dropdown-toggle {{#if esProyectos}}active{{/if}}" data-bs-toggle="dropdown">Proyectos</a>
             <div class="dropdown-menu m-0 bg-secondary border-0">
               <a href="/proyectos/nebritinder" class="dropdown-item text-white">NebriTinder</a>
+              {{#each empresa.otrosProyectos}}
+                <a href="/proyectos/{{this.slug}}" class="dropdown-item text-white">{{this.nombre}}</a>
+              {{/each}}
             </div>
           </div>
           <a href="#footer-contact" class="nav-item nav-link">Contacto</a>
@@ -98,6 +101,9 @@
           <a class="btn btn-link" href="#footer-contact">Contáctanos</a>
           <a class="btn btn-link" href="/servicios">Nuestros Servicios</a>
           <a class="btn btn-link" href="/proyectos/nebritinder">Proyecto NebriTinder</a>
+          {{#each empresa.otrosProyectos}}
+            <a class="btn btn-link" href="/proyectos/{{this.slug}}">{{this.nombre}}</a>
+          {{/each}}
           <a class="btn btn-link" href="/#team">Nuestro Equipo</a>
         </div>
         <div class="col-lg-4 col-md-6">
