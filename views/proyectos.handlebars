@@ -1,13 +1,13 @@
 <!-- Page Header Start -->
 <div class="container-fluid page-header header-nebritinder py-5 mb-5 wow fadeIn" data-wow-delay="0.1s">
   <div class="container text-center py-5">
-    <img src="/img/logo-nebritinder.png" alt="Logo NebriTinder" style="width: 315px; height: 315px; object-fit: cover; border-radius: 24px;" class="mb-3 shadow">
+    <img src="/img/logo-nebritinder.png" alt="Logo NebriTinder" style="width: 315px; height: 315px; object-fit: cover; border-radius: 24px; border: 2px solid {{empresa.proyectoPrincipal.color}}; box-shadow: 0 0 24px rgba(255, 90, 121, 0.35);" class="mb-3">
     <h1 class="display-3 text-white text-uppercase mb-3 animated slideInDown">{{empresa.proyectoPrincipal.nombre}}</h1>
     
     <!-- Enlace directo al repositorio de GitHub con icono -->
     <div class="mb-4">
-      <a href="https://github.com/pedrorodmar/nebriTinder" target="_blank" class="btn btn-outline-light rounded-pill px-4 py-2 text-uppercase fw-bold text-white shadow-sm" style="letter-spacing: 1px; border-color: rgba(255,255,255,0.4);">
-        <i class="fab fa-github me-2 text-primary"></i> Repositorio GitHub
+      <a href="{{empresa.proyectoPrincipal.github}}" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light rounded-pill px-4 py-2 text-uppercase fw-bold text-white shadow-sm" style="letter-spacing: 1px; border-color: rgba(255,255,255,0.4);">
+        <i class="fab fa-github me-2" style="color: {{empresa.proyectoPrincipal.color}} !important;"></i> Repositorio GitHub
       </a>
     </div>
 
@@ -15,7 +15,7 @@
       <ol class="breadcrumb justify-content-center text-uppercase mb-0">
         <li class="breadcrumb-item"><a class="text-white" href="/">Inicio</a></li>
         <li class="breadcrumb-item"><a class="text-white" href="/proyectos/nebritinder">Proyectos</a></li>
-        <li class="breadcrumb-item text-primary active" aria-current="page">NebriTinder</li>
+        <li class="breadcrumb-item active" aria-current="page" style="color: {{empresa.proyectoPrincipal.color}} !important;">NebriTinder</li>
       </ol>
     </nav>
   </div>
@@ -26,12 +26,12 @@
 <div class="container-xxl py-5">
   <div class="container">
     <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 750px;">
-      <p class="d-inline-block bg-secondary text-primary py-1 px-4">Proyecto Estrella · LDBack S.L.</p>
+      <p class="d-inline-block bg-secondary py-1 px-4" style="color: {{empresa.proyectoPrincipal.color}} !important;">Proyecto Estrella · LDBack S.L.</p>
       <h1 class="text-uppercase mb-3">{{empresa.proyectoPrincipal.eslogan}}</h1>
       <p class="mb-4">{{empresa.proyectoPrincipal.descripcion}}</p>
       <div>
         {{#each empresa.proyectoPrincipal.tecnologias}}
-        <span class="badge bg-secondary text-primary rounded-0 px-3 py-2 m-1 text-uppercase">{{this}}</span>
+        <span class="badge bg-secondary rounded-0 px-3 py-2 m-1 text-uppercase" style="color: {{../empresa.proyectoPrincipal.color}} !important;">{{this}}</span>
         {{/each}}
       </div>
     </div>
@@ -41,14 +41,14 @@
       <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
         <div class="service-item position-relative overflow-hidden bg-secondary d-flex h-100 p-5 ps-0">
           <div class="bg-dark d-flex flex-shrink-0 align-items-center justify-content-center" style="width: 60px; height: 60px;">
-            <img class="img-fluid" src="{{this.icono}}" alt="{{this.titulo}}">
+            <img class="img-fluid" src="{{this.icono}}" alt="{{this.titulo}}" style="filter: brightness(0) saturate(100%) invert(53%) sepia(74%) saturate(2634%) hue-rotate(318deg) brightness(101%) contrast(101%) !important;">
           </div>
           <div class="ps-4">
             <h3 class="text-uppercase mb-3">{{this.titulo}}</h3>
             <p>{{this.descripcion}}</p>
-            <span class="text-uppercase text-primary">{{this.etiqueta}}</span>
+            <span class="text-uppercase" style="color: {{../empresa.proyectoPrincipal.color}} !important;">{{this.etiqueta}}</span>
           </div>
-          <a class="btn btn-square" href="/#team"><i class="fa fa-plus text-primary"></i></a>
+          <a class="btn btn-square" href="/#team"><i class="fa fa-plus" style="color: {{../empresa.proyectoPrincipal.color}} !important;"></i></a>
         </div>
       </div>
       {{/each}}

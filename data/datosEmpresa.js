@@ -62,6 +62,7 @@ const datosEmpresa = {
   ],
   proyectoPrincipal: {
     nombre: "NebriTinder",
+    color: "#f84d9c",
     eslogan: "Conecta con talento universitario sin comprometer tu privacidad",
     descripcion: "NebriTinder es una aplicación web full-stack desarrollada íntegramente por LDBack S.L. Diseñada para conectar perfiles afines dentro del entorno académico y profesional mediante dinámicas innovadoras que protegen la identidad del usuario.",
     github: "https://github.com/pedrorodmar/nebriTinder",
@@ -90,6 +91,8 @@ const datosEmpresa = {
   otrosProyectos: [
     {
       slug: "combate-rpg",
+      color: "#FF2A5F",
+      logo: "/img/logo-berserk.png",
       fondo: "/img/bg-berserk.jpeg",
       icono: "fas fa-dragon",
       nombre: "Combate RPG",
@@ -121,6 +124,8 @@ const datosEmpresa = {
     },
     {
       slug: "solitario",
+      color: "#00FF88",
+      logo: "/img/logo-solitario.png",
       icono: "fas fa-layer-group",
       fondo: "/img/bg-solitario.jpeg",
       nombre: "Solitario",
@@ -152,6 +157,8 @@ const datosEmpresa = {
     },
     {
       slug: "trivial-halloween",
+      color: "#FF8800",
+      logo: "/img/logo-trivial.png",
       fondo: "/img/bg-halloween.jpeg",
       icono: "fas fa-ghost",
       nombre: "Trivial Halloween",

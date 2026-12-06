@@ -1,17 +1,17 @@
 <!-- Page Header Start -->
 <div class="container-fluid page-header py-5 mb-5 wow fadeIn" data-wow-delay="0.1s" style="background: linear-gradient(rgba(15, 10, 25, 0.60), rgba(15, 10, 25, 0.60)), url('{{proyecto.fondo}}') center center / cover no-repeat !important;">
   <div class="container text-center py-5">
-    <!-- ... resto de tu código exactamente igual ... -->
-    <!-- ... resto de tu plantilla exactamente igual ... -->
-    <div class="bg-secondary d-inline-flex align-items-center justify-content-center mb-3 shadow" style="width: 180px; height: 180px; border-radius: 24px; border: 2px solid rgba(255,255,255,0.12);">
-      <i class="{{proyecto.icono}} fa-4x text-primary"></i>
-    </div>
+    
+  <div class="d-inline-flex align-items-center justify-content-center mb-3 shadow" style="width: 240px; height: 240px; background-color: rgba(18, 19, 28, 0.75); border-radius: 24px; border: 2px solid {{proyecto.color}}; box-shadow: 0 0 18px {{proyecto.color}}33 !important;">
+    <img src="{{proyecto.logo}}" alt="Logo {{proyecto.nombre}}" style="width: 180px; height: 180px; object-fit: contain;">
+  </div>
+
     <h1 class="display-3 text-white text-uppercase mb-3 animated slideInDown">{{proyecto.nombre}}</h1>
     
     <!-- Enlace directo al repositorio de GitHub con icono -->
     <div class="mb-4">
       <a href="{{proyecto.github}}" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light rounded-pill px-4 py-2 text-uppercase fw-bold text-white shadow-sm" style="letter-spacing: 1px; border-color: rgba(255,255,255,0.4);">
-        <i class="fab fa-github me-2 text-primary"></i> Repositorio GitHub
+        <i class="fab fa-github me-2" style="color: {{proyecto.color}} !important;"></i> Repositorio GitHub
       </a>
     </div>
 
@@ -19,7 +19,7 @@
       <ol class="breadcrumb justify-content-center text-uppercase mb-0">
         <li class="breadcrumb-item"><a class="text-white" href="/">Inicio</a></li>
         <li class="breadcrumb-item"><a class="text-white" href="/proyectos/nebritinder">Proyectos</a></li>
-        <li class="breadcrumb-item text-primary active" aria-current="page">{{proyecto.nombre}}</li>
+        <li class="breadcrumb-item active" aria-current="page" style="color: {{proyecto.color}} !important;">{{proyecto.nombre}}</li>
       </ol>
     </nav>
   </div>
@@ -30,12 +30,12 @@
 <div class="container-xxl py-5">
   <div class="container">
     <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 750px;">
-      <p class="d-inline-block bg-secondary text-primary py-1 px-4">{{proyecto.etiqueta}} · LDBack S.L.</p>
+      <p class="d-inline-block bg-secondary py-1 px-4" style="color: {{proyecto.color}} !important;">{{proyecto.etiqueta}} · LDBack S.L.</p>
       <h1 class="text-uppercase mb-3">{{proyecto.eslogan}}</h1>
       <p class="mb-4">{{proyecto.descripcion}}</p>
       <div>
         {{#each proyecto.tecnologias}}
-        <span class="badge bg-secondary text-primary rounded-0 px-3 py-2 m-1 text-uppercase">{{this}}</span>
+        <span class="badge bg-secondary rounded-0 px-3 py-2 m-1 text-uppercase" style="color: {{../proyecto.color}} !important;">{{this}}</span>
         {{/each}}
       </div>
     </div>
@@ -45,14 +45,14 @@
       <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
         <div class="service-item position-relative overflow-hidden bg-secondary d-flex h-100 p-5 ps-0">
           <div class="bg-dark d-flex flex-shrink-0 align-items-center justify-content-center" style="width: 60px; height: 60px;">
-            <i class="{{this.icono}} fa-lg text-primary"></i>
+            <i class="{{this.icono}} fa-lg" style="color: {{../proyecto.color}} !important;"></i>
           </div>
           <div class="ps-4">
             <h3 class="text-uppercase mb-3">{{this.titulo}}</h3>
             <p>{{this.descripcion}}</p>
-            <span class="text-uppercase text-primary">{{this.etiqueta}}</span>
+            <span class="text-uppercase" style="color: {{../proyecto.color}} !important;">{{this.etiqueta}}</span>
           </div>
-          <a class="btn btn-square" href="/#team"><i class="fa fa-plus text-primary"></i></a>
+          <a class="btn btn-square" href="/#team"><i class="fa fa-plus" style="color: {{../proyecto.color}} !important;"></i></a>
         </div>
       </div>
       {{/each}}
