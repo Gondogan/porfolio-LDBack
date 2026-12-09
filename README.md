@@ -82,18 +82,21 @@ porfolio-LDBack/
 ├── package.json                    # Dependencias y scripts de ejecución
 └── README.md                       # Documentación del proyecto
 
+
 ---
+
+  ```
 ## 🚀 Instalación y Despliegue Local
 ---
 Sigue estos pasos para descargar, configurar y ejecutar el proyecto en tu entorno local:
 
-### 1.  Requisitos previos
+## 1.  Requisitos previos
 * Tener instalado **[Node.js](https://nodejs.org/)** (`v18` o superior).
 * Tener instalado **[pnpm](https://pnpm.io/)**. Si aún no lo tienes, instálalo globalmente ejecutando:
   ```bash
   npm install -g pnpm
   ```
-
+  
 ## 2. Descargar el código fuente
 Elige una de las dos opciones para obtener el proyecto en tu equipo:
 
