@@ -128,4 +128,4 @@ Inicia la aplicación utilizando uno de los siguientes comandos según tus neces
 ### 5. Abrir la web en el navegador
 Con el servidor activo en la terminal, abre tu navegador y entra en:
 
->  **`http://localhost:3000`**
+  **`http://localhost:3000`**
