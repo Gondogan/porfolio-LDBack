@@ -89,14 +89,14 @@ porfolio-LDBack/
 ## Instalación y Despliegue Local
 Sigue estos pasos para descargar, configurar y ejecutar el proyecto en tu entorno local:
 
-## 1.  Requisitos previos
+### 1.  Requisitos previos
 * Tener instalado **[Node.js](https://nodejs.org/)** (`v18` o superior).
 * Tener instalado **[pnpm](https://pnpm.io/)**. Si aún no lo tienes, instálalo globalmente ejecutando:
   ```bash
   npm install -g pnpm
   ```
   
-## 2. Descargar el código fuente
+### 2. Descargar el código fuente
 Elige una de las dos opciones para obtener el proyecto en tu equipo:
 
 * **Opción A — Clonar mediante Git (recomendado):**
@@ -110,7 +110,7 @@ Elige una de las dos opciones para obtener el proyecto en tu equipo:
   2. Descomprime la carpeta descargada en tu ordenador.
   3. Abre una terminal y sitúate dentro de la carpeta raíz del proyecto (`porfolio-LDBack`).
 
-## 3. Instalar las dependencias
+### 3. Instalar las dependencias
 Una vez dentro de la carpeta del proyecto, instala todos los paquetes necesarios (`express`, `express-handlebars`, etc.) con `pnpm`:
 
 ```bash
@@ -125,7 +125,7 @@ Inicia la aplicación utilizando uno de los siguientes comandos según tus neces
 | **Desarrollo** | `pnpm run dev` | Inicia el servidor con reinicio automático mediante **Nodemon** |
 | **Producción** | `pnpm start` | Arranque estándar del servidor (`node index.js`) |
 
-## 5. Abrir la web en el navegador
+### 5. Abrir la web en el navegador
 Con el servidor activo en la terminal, abre tu navegador y entra en:
 
 >  **`http://localhost:3000`**
