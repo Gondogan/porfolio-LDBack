@@ -86,8 +86,7 @@ porfolio-LDBack/
 ---
 
   ```
-## 🚀 Instalación y Despliegue Local
----
+## Instalación y Despliegue Local
 Sigue estos pasos para descargar, configurar y ejecutar el proyecto en tu entorno local:
 
 ## 1.  Requisitos previos
