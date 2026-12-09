@@ -31,7 +31,7 @@
 
 **LDBack S.L.** es el portfolio corporativo de nuestro estudio de desarrollo web nacido en el ciclo formativo de **Desarrollo de Aplicaciones Web (DAW)**. 
 
-Construido sobre una arquitectura **MVC modular** en servidor, el sitio presenta nuestros servicios de ingeniería web, los perfiles técnicos del equipo y nuestro catálogo de aplicaciones —encabezado por nuestro producto insignia (**NebriTinder**) junto a vistas dinámicas individualizadas para cada proyecto secundario—, combinando una estética oscura con identidad corporativa morada (`#7C3AED`), animaciones fluidas y renderizado dinámico de plantillas.
+Construido sobre una arquitectura **MVC modular** en servidor, el sitio presenta nuestros servicios de ingeniería web, los perfiles técnicos del equipo y nuestro catálogo de aplicaciones, encabezado por nuestro producto insignia (**NebriTinder**) junto a vistas dinámicas individualizadas para cada proyecto secundario, combinando una estética oscura con identidad corporativa morada (`#7C3AED`), animaciones fluidas y renderizado dinámico de plantillas.
 
 ---
 
