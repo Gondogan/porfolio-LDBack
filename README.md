@@ -82,9 +82,6 @@ porfolio-LDBack/
 ├── package.json                    # Dependencias y scripts de ejecución
 └── README.md                       # Documentación del proyecto
 
-
----
-
   ```
 ## Instalación y Despliegue Local
 Sigue estos pasos para descargar, configurar y ejecutar el proyecto en tu entorno local:
