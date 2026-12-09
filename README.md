@@ -16,11 +16,11 @@
   </p>
 
   <p>
-    <a href="#-stack-tecnológico">Stack Tecnológico</a> •
-    <a href="#-estructura-del-proyecto">Arquitectura</a> •
-    <a href="#-proyecto-estrella-nebritinder">NebriTinder</a> •
-    <a href="#-equipo-fundador">Equipo</a> •
-    <a href="#-instalación-y-despliegue-local">Instalación</a>
+    <a href="#stack-tecnológico">Stack Tecnológico</a> •
+    <a href="#estructura-del-proyecto">Arquitectura</a> •
+    <a href="#escaparate-de-proyectos">Proyectos</a> •
+    <a href="#equipo-fundador">Equipo</a> •
+    <a href="#instalación-y-despliegue-local">Instalación</a>
   </p>
 
 </div>
@@ -31,7 +31,7 @@
 
 **LDBack S.L.** es el portfolio corporativo de nuestro estudio de desarrollo web nacido en el ciclo formativo de **Desarrollo de Aplicaciones Web (DAW)**. 
 
-Construido sobre una arquitectura **MVC modular** en servidor, el sitio presenta nuestros servicios de ingeniería web, los perfiles técnicos del equipo y nuestro producto insignia (**NebriTinder**), combinando una estética oscura con identidad corporativa morada (`#7C3AED`), animaciones fluidas y renderizado dinámico de plantillas.
+Construido sobre una arquitectura **MVC modular** en servidor, el sitio presenta nuestros servicios de ingeniería web, los perfiles técnicos del equipo y nuestro catálogo de aplicaciones —encabezado por nuestro producto insignia (**NebriTinder**) junto a vistas dinámicas individualizadas para cada proyecto secundario—, combinando una estética oscura con identidad corporativa morada (`#7C3AED`), animaciones fluidas y renderizado dinámico de plantillas.
 
 ---
 
@@ -57,23 +57,27 @@ Construido sobre una arquitectura **MVC modular** en servidor, el sitio presenta
 
 ## Estructura del Proyecto
 
-El proyecto sigue una separación limpia entre datos, vistas modulares y recursos estáticos:
+El proyecto sigue una separación limpia entre datos, controladores de rutas, vistas modulares y recursos estáticos:
 
 ```text
-ldback-portfoliov2/
+porfolio-LDBack/
 ├── 📁 data/
-│   └── datosEmpresa.js         # Fuente única de datos (servicios, equipo, proyectos)
+│   └── datosEmpresa.js             # Fuente única de datos (servicios, equipo, proyectos y fondos)
 ├── 📁 public/
-│   ├── 📁 css/                 # Hojas de estilo (Bootstrap + custom.css corporativo)
-│   ├── 📁 img/                 # Logotipos, avatares, fondos e iconos
-│   ├── 📁 js/                  # Scripts de interacción y animaciones en cliente
-│   └── 📁 lib/                 # Librerías externas (WOW.js, OwlCarousel, Animate.css)
+│   ├── 📁 css/                     # Hojas de estilo (Bootstrap + custom.css corporativo)
+│   ├── 📁 img/                     # Logotipos, avatares, fondos dinámicos (bg-*.jpeg) e iconos
+│   ├── 📁 js/                      # Scripts de interacción y animaciones en cliente
+│   └── 📁 lib/                     # Librerías externas (WOW.js, OwlCarousel, Animate.css)
+├── 📁 routes/
+│   └── portfolio.js                # Controladores y rutas parametrizadas (/equipo/:slug, /proyectos/:slug)
 ├── 📁 views/
-│   ├── 📁 layouts/             # Plantilla maestra (main.handlebars)
-│   ├── index.handlebars        # Página de inicio (Hero, About, Services, Team)
-│   ├── perfil.handlebars       # Vista dinámica de perfil individual (/equipo/:slug)
-│   ├── servicios.handlebars    # Catálogo detallado de servicios
-│   └── nebritinder.handlebars  # Landing dedicada al proyecto estrella
-├── index.js                    # Punto de entrada y configuración de rutas Express
-├── package.json                # Dependencias y scripts de ejecución
-└── README.md                   # Documentación del proyecto
+│   ├── 📁 layouts/                 # Plantilla maestra (main.handlebars)
+│   ├── 📁 partials/                # Componentes reutilizables (navbar, footer, etc.)
+│   ├── index.handlebars            # Página de inicio (Hero, About, Services, Team)
+│   ├── perfil.handlebars           # Vista dinámica de perfil individual (/equipo/:slug)
+│   ├── servicios.handlebars        # Catálogo detallado de servicios
+│   ├── proyectos.handlebars        # Landing dedicada al proyecto estrella (NebriTinder)
+│   └── proyecto-detalle.handlebars # Vista dinámica individual para cada proyecto secundario
+├── index.js                        # Punto de entrada y configuración del servidor Express
+├── package.json                    # Dependencias y scripts de ejecución
+└── README.md                       # Documentación del proyecto
