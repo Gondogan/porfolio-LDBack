@@ -1,11 +1,6 @@
 const datosEmpresa = {
   nombreLinea1: "LDBACK",
   nombreLinea2: "S.L.",
-  rolesRotatorios: [
-    "DESARROLLO WEB FULL-STACK",
-    "SEGURIDAD & PRIVACIDAD",
-    "CREADORES DE NEBRITINDER"
-  ],
   sobreNosotros: {
     etiqueta: "Sobre Nosotros",
     titulo: "DISEÑO, CÓDIGO Y PRIVACIDAD EN CADA PROYECTO.",
