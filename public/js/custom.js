@@ -6,7 +6,7 @@
   });
 });
 
-// 0. Efecto oleaje en las tarjetas de Services y Team (antes de que arranque WOW.js)
+// Efecto oleaje en las tarjetas de Services y Team (antes de que arranque WOW.js)
 ["#services .row > div", "#team .row > div"].forEach((selector) => {
   document.querySelectorAll(selector).forEach((tarjeta, index) => {
     const delay = (0.1 + (index % 3) * 0.2).toFixed(1) + "s";
@@ -32,7 +32,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if (rotatorEl) {
     const frases = [
       "DESARROLLO WEB FULL-STACK",
-      "CIBERSEGURIDAD & PRIVACIDAD",
+      "SEGURIDAD & PRIVACIDAD",
       "CREADORES DE NEBRITINDER"
     ];
     let index = 0;
